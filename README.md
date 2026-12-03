@@ -1,6 +1,6 @@
 # AgentLab
 
-AgentLab is a terminal chat app for configurable AI agents, built with Textual
+AgentLab is a lightweight agent harness with a terminal chat interface for configurable AI agents, built with Textual
 and LangChain. It supports Google Gemini and OpenRouter. Chats are kept in RAM;
 agent tools and prompts are configured in `agents/`.
 
