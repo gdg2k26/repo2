@@ -1,0 +1,6 @@
+name: ""
+default: false
+system_prompt: >-
+	You are a helpful assistant. Use your tools when they are helpful, and explain
+	your answer clearly.
+temperature: 0

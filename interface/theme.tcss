@@ -1,0 +1,321 @@
+$background: #0a0a0a;
+$surface: #1a1a1a;
+$surface-raised: #202020;
+$text: #f2f2f2;
+$muted: #858585;
+$accent: #ff8c1a;
+$purple: #a855f7;
+$success: #55d68b;
+$error: #ff6b6b;
+
+Screen {
+    background: $background;
+    color: $text;
+    align: center middle;
+}
+
+Input {
+    background: $surface;
+    color: $text;
+    border: none;
+    padding: 0 1;
+}
+
+Input:focus {
+    border: none;
+}
+
+/* Home is a single centered column with a compact prompt panel. */
+#home-column {
+    width: 72;
+    max-width: 90%;
+    height: auto;
+}
+
+#logo {
+    width: 100%;
+    height: auto;
+    margin-bottom: 1;
+    color: $text;
+    text-style: bold;
+    text-align: center;
+}
+
+#home-subtitle {
+    width: 100%;
+    height: 1;
+    margin-bottom: 2;
+    color: $muted;
+    text-align: center;
+}
+
+.prompt-panel {
+    width: 100%;
+    height: auto;
+    background: $surface;
+    border-left: solid $accent;
+    padding: 1 2;
+}
+
+#home-prompt-panel Input {
+    width: 100%;
+    height: 3;
+}
+
+#home-hints {
+    width: 100%;
+    height: 1;
+    margin-top: 1;
+    text-align: right;
+}
+
+#version {
+    dock: bottom;
+    width: 100%;
+    height: 1;
+    margin-bottom: 1;
+    padding-right: 2;
+    color: $muted;
+    text-align: right;
+}
+
+/* The center track keeps the conversation column bounded and centered. */
+#chat-layout {
+    width: 100%;
+    height: 100%;
+    layout: horizontal;
+}
+
+#conversation {
+    width: 1fr;
+    height: 100%;
+    layout: vertical;
+    padding: 1 3;
+}
+
+#message-track {
+    width: 100%;
+    height: 1fr;
+    layout: horizontal;
+    align: center top;
+}
+
+#message-column {
+    width: 100%;
+    max-width: 100;
+    height: 100%;
+    padding: 1 2;
+}
+
+#messages {
+    width: 100%;
+    height: 1fr;
+    scrollbar-size-vertical: 1;
+    scrollbar-color: #383838;
+    scrollbar-color-hover: #383838;
+}
+
+.user-message {
+    width: 100%;
+    height: auto;
+    margin: 0 0 1 0;
+    padding: 1 2;
+    background: $surface;
+    border-left: solid $purple;
+}
+
+.user-message-text {
+    width: 100%;
+    height: auto;
+    color: $text;
+}
+
+.agent-message {
+    width: 100%;
+    height: auto;
+    margin: 0 0 1 0;
+}
+
+.agent-message-label {
+    width: 100%;
+    height: 1;
+    margin-bottom: 1;
+    color: $accent;
+}
+
+.agent-message-body {
+    width: 100%;
+    height: auto;
+    padding: 1 2;
+    background: $surface;
+}
+
+.agent-message-body MarkdownH1,
+.agent-message-body MarkdownH2,
+.agent-message-body MarkdownH3 {
+    color: $text;
+}
+
+.reply-duration {
+    width: 100%;
+    height: 1;
+    color: $muted;
+    text-align: right;
+}
+
+.switch-divider {
+    width: 100%;
+    height: 1;
+    margin: 1 0;
+    color: $muted;
+    text-align: center;
+}
+
+/* Keep the prompt and footer in separate rows with visible breathing room. */
+#prompt-track,
+#footer-track {
+    width: 100%;
+    layout: horizontal;
+    align: center middle;
+}
+
+#prompt-track {
+    height: auto;
+}
+
+#chat-prompt-panel {
+    width: 100%;
+    max-width: 100;
+    min-width: 36;
+    margin-top: 1;
+    padding: 1 2;
+}
+
+#chat-prompt-panel Input {
+    width: 100%;
+    height: 3;
+}
+
+#chat-prompt-panel Input:disabled {
+    color: $muted;
+}
+
+#footer-track {
+    height: 1;
+    margin-top: 1;
+}
+
+#chat-footer {
+    width: 100%;
+    max-width: 100;
+    height: 1;
+    layout: horizontal;
+    align: left middle;
+}
+
+#run-state {
+    width: 1fr;
+    color: $muted;
+}
+
+#run-state.is-running {
+    color: $accent;
+}
+
+#chat-hints {
+    width: auto;
+    text-align: right;
+}
+
+/* Only runtime tool events create rows here; tools never enter the chat log. */
+#sidebar {
+    width: 28;
+    min-width: 28;
+    max-width: 28;
+    height: 100%;
+    padding: 2 3;
+    background: #111111;
+    border-left: solid #2a2a2a;
+}
+
+.sidebar-section-title {
+    width: 100%;
+    height: 1;
+    color: $accent;
+    text-style: dim;
+}
+
+.sidebar-value {
+    width: 100%;
+    height: 1;
+    margin-bottom: 2;
+    color: $text;
+}
+
+#sidebar-agent {
+    width: 100%;
+    height: 1;
+    margin-bottom: 2;
+    color: $accent;
+}
+
+#used-tools {
+    width: 100%;
+    height: auto;
+    margin-bottom: 2;
+}
+
+#tools-none {
+    width: 100%;
+    height: 1;
+    margin-bottom: 1;
+    color: $muted;
+}
+
+.used-tool {
+    width: 100%;
+    height: 1;
+    layout: horizontal;
+    margin-bottom: 1;
+}
+
+.used-tool-name {
+    width: 1fr;
+    height: 1;
+    color: $text;
+}
+
+.used-tool-status {
+    width: auto;
+    height: 1;
+    text-align: right;
+}
+
+.status-running {
+    color: $accent;
+}
+
+.status-done {
+    color: $success;
+}
+
+.status-failed {
+    color: $error;
+}
+
+.sidebar-muted {
+    color: $muted;
+}
+
+Toast {
+    background: $surface-raised;
+    color: $text;
+    border-left: solid $success !important;
+}
+
+ToastRack {
+    dock: top;
+    align: right top;
+    margin-top: 1;
+    margin-bottom: 0;
+}
